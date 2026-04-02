@@ -130,7 +130,7 @@ Dokumen ini tersedia untuk tujuan pembelajaran. Penggunaan kembali harus dengan 
 
 ## 📞 Kontak & Support
 
-- **Email**: audit.si.support@example.com
+- **Email**: taufik.hidayatnst02@gmail.com
 - **GitHub**: [Bank-Soal-Audit-TI-GIFT](https://github.com/15-188-Taufik/Bank-Soal-Audit-TI-GIFT.git)
 
 ---
