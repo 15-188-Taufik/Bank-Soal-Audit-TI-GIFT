@@ -1,8 +1,8 @@
-# Bank Soal Audit - Sistem Informasi (SI)
+# Bank Soal Audit Teknologi Informasi
 
 ## 📚 Deskripsi
 
-Repositori ini berisi **Bank Soal Audit Sistem Informasi** yang komprehensif, dirancang untuk mendukung pembelajaran dan persiapan ujian Audit SI. Soal-soal ini mencakup domain standar **ISACA** dan framework audit terkini, dengan fokus pada praktik profesional dan standar kompetensi auditor SI.
+Repositori ini berisi **Bank Soal Audit Teknologi Informasi** yang komprehensif, dirancang untuk mendukung pembelajaran dan persiapan ujian Audit SI. Soal-soal ini mencakup domain standar **ISACA** dan framework audit terkini, dengan fokus pada praktik profesional dan standar kompetensi auditor SI.
 
 ## 📋 Format & Kompatibilitas
 
